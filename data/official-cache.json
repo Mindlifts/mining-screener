@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T21:59:09.784Z",
-  "expiresAt": "2026-12-09T21:59:09.784Z",
+  "generatedAt": "2026-12-10T00:59:20.469Z",
+  "expiresAt": "2026-12-11T00:59:20.469Z",
   "sourcePolicy": "Official/regulatory filings are refreshed at most once per calendar day. Prefer SEC bulk files for broader universes and preserve the last cache if a source is unavailable.",
   "records": {
     "pan-american-silver": {
@@ -8,7 +8,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000771992.json",
       "regulator": "SEC",
       "filedAt": "2026-02-18",
-      "refreshedAt": "2026-12-08T21:59:04.811Z",
+      "refreshedAt": "2026-12-10T00:59:15.820Z",
       "metrics": {
         "revenue": 3619,
         "cash": 1215,
@@ -22,7 +22,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001308648.json",
       "regulator": "SEC",
       "filedAt": "2026-03-31",
-      "refreshedAt": "2026-12-08T21:59:05.042Z",
+      "refreshedAt": "2026-12-10T00:59:16.109Z",
       "metrics": {
         "revenue": 1257.2,
         "cash": 793.4,
@@ -36,7 +36,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001277866.json",
       "regulator": "SEC",
       "filedAt": "2026-03-30",
-      "refreshedAt": "2026-12-08T21:59:05.302Z",
+      "refreshedAt": "2026-12-10T00:59:16.354Z",
       "metrics": {
         "revenue": 467.5,
         "cash": 215.4,
@@ -50,7 +50,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000719413.json",
       "regulator": "SEC",
       "filedAt": "2026-11-04",
-      "refreshedAt": "2026-12-08T21:59:05.698Z",
+      "refreshedAt": "2026-12-10T00:59:16.787Z",
       "metrics": {
         "revenue": 646,
         "cash": 691.6,
@@ -65,7 +65,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001796073.json",
       "regulator": "SEC",
       "filedAt": "2025-07-18",
-      "refreshedAt": "2026-12-08T21:59:05.887Z",
+      "refreshedAt": "2026-12-10T00:59:17.033Z",
       "metrics": {
         "sharesOutstanding": 298374460
       },
@@ -80,7 +80,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001009001.json",
       "regulator": "SEC",
       "filedAt": "2026-03-19",
-      "refreshedAt": "2026-12-08T21:59:06.075Z",
+      "refreshedAt": "2026-12-10T00:59:17.224Z",
       "metrics": {
         "sharesOutstanding": 435457978
       },
@@ -95,7 +95,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001698535.json",
       "regulator": "SEC",
       "filedAt": "2026-03-04",
-      "refreshedAt": "2026-12-08T21:59:06.366Z",
+      "refreshedAt": "2026-12-10T00:59:17.483Z",
       "metrics": {
         "sharesOutstanding": 659960072
       },
@@ -110,7 +110,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001063259.json",
       "regulator": "SEC",
       "filedAt": "2026-03-30",
-      "refreshedAt": "2026-12-08T21:59:06.547Z",
+      "refreshedAt": "2026-12-10T00:59:17.806Z",
       "metrics": {
         "revenue": 11.1,
         "cash": 2.9,
@@ -124,7 +124,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831259.json",
       "regulator": "SEC",
       "filedAt": "2026-11-06",
-      "refreshedAt": "2026-12-08T21:59:06.773Z",
+      "refreshedAt": "2026-12-10T00:59:18.058Z",
       "metrics": {
         "revenue": 7425,
         "cash": 4335,
@@ -140,7 +140,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001001838.json",
       "regulator": "SEC",
       "filedAt": "2026-10-30",
-      "refreshedAt": "2026-12-08T21:59:07.001Z",
+      "refreshedAt": "2026-12-10T00:59:18.516Z",
       "metrics": {
         "revenue": 4696.6,
         "cash": 4823.7,
@@ -155,7 +155,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001164727.json",
       "regulator": "SEC",
       "filedAt": "2026-10-22",
-      "refreshedAt": "2026-12-08T21:59:07.568Z",
+      "refreshedAt": "2026-12-10T00:59:19.021Z",
       "metrics": {
         "revenue": 6363,
         "cash": 8827,
@@ -171,7 +171,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002809.json",
       "regulator": "SEC",
       "filedAt": "2026-03-19",
-      "refreshedAt": "2026-12-08T21:59:07.748Z",
+      "refreshedAt": "2026-12-10T00:59:19.292Z",
       "metrics": {
         "sharesOutstanding": 500046600
       },
@@ -182,7 +182,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001064728.json",
       "regulator": "SEC",
       "filedAt": "2026-11-06",
-      "refreshedAt": "2026-12-08T21:59:08.865Z",
+      "refreshedAt": "2026-12-10T00:59:19.532Z",
       "metrics": {
         "revenue": 1096.3,
         "cash": 434.3,
@@ -197,7 +197,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001710366.json",
       "regulator": "SEC",
       "filedAt": "2026-11-05",
-      "refreshedAt": "2026-12-08T21:59:09.054Z",
+      "refreshedAt": "2026-12-10T00:59:19.902Z",
       "metrics": {
         "revenue": 1145.1,
         "cash": 428.2,
@@ -212,7 +212,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001162896.json",
       "regulator": "SEC",
       "filedAt": "2026-11-12",
-      "refreshedAt": "2026-12-08T21:59:09.596Z",
+      "refreshedAt": "2026-12-10T00:59:20.268Z",
       "metrics": {
         "revenue": 129.5,
         "cash": 7.8,
@@ -226,7 +226,7 @@
       "sourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001017413.json",
       "regulator": "SEC",
       "filedAt": "2026-03-26",
-      "refreshedAt": "2026-12-08T21:59:09.784Z",
+      "refreshedAt": "2026-12-10T00:59:20.469Z",
       "metrics": {
         "sharesOutstanding": 2081578000
       },
