@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-10T00:59:21.735Z",
-  "expiresAt": "2026-12-11T00:59:21.792Z",
+  "generatedAt": "2026-12-11T03:39:57.209Z",
+  "expiresAt": "2026-12-12T03:39:57.210Z",
   "sourcePolicy": "Commodity cache refreshes at most once per calendar day. Current values use fallback futures/alternative symbols where free chart data is available; replace with Alpha Vantage, FRED, exchange, or specialist vendor feeds for production use.",
   "records": {
     "Gold": {
-      "price": 3841.4,
-      "changePercent": 1.5,
+      "price": 3670.5,
+      "changePercent": -3,
       "source": "Yahoo Finance delayed COMEX gold futures",
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/GC%3DF?range=5d&interval=1d",
-      "quoteTime": "2026-12-10T00:49:20.000Z",
-      "refreshedAt": "2026-12-10T00:59:20.785Z",
+      "quoteTime": "2026-12-11T03:29:44.000Z",
+      "refreshedAt": "2026-12-11T03:39:56.384Z",
       "stale": false
     },
     "Silver": {
-      "price": 46.81,
-      "changePercent": 2.5,
+      "price": 42.74,
+      "changePercent": -4.2,
       "source": "Yahoo Finance delayed COMEX silver futures",
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/SI%3DF?range=5d&interval=1d",
-      "quoteTime": "2026-12-10T00:49:08.000Z",
-      "refreshedAt": "2026-12-10T00:59:20.963Z",
+      "quoteTime": "2026-12-11T03:29:52.000Z",
+      "refreshedAt": "2026-12-11T03:39:56.550Z",
       "stale": false
     },
     "Copper": {
-      "price": 5.66,
-      "changePercent": 1.5,
+      "price": 5.48,
+      "changePercent": 0.2,
       "source": "Yahoo Finance delayed COMEX copper futures",
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/HG%3DF?range=5d&interval=1d",
-      "quoteTime": "2026-12-10T00:48:47.000Z",
-      "refreshedAt": "2026-12-10T00:59:21.142Z",
+      "quoteTime": "2026-12-11T03:29:28.000Z",
+      "refreshedAt": "2026-12-11T03:39:56.723Z",
       "stale": false
     },
     "Oil & Gas": {
-      "price": 82.17,
-      "changePercent": -1.2,
+      "price": 80.12,
+      "changePercent": -1.8,
       "source": "Yahoo Finance delayed NYMEX WTI futures",
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=5d&interval=1d",
-      "quoteTime": "2026-12-10T00:48:42.000Z",
-      "refreshedAt": "2026-12-10T00:59:21.318Z",
+      "quoteTime": "2026-12-11T03:29:54.000Z",
+      "refreshedAt": "2026-12-11T03:39:56.885Z",
       "stale": false
     },
     "Uranium": {
@@ -45,7 +45,7 @@
       "source": "Yahoo Finance uranium futures/alternative symbol",
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/UX%3DF?range=5d&interval=1d",
       "quoteTime": "2026-10-22T14:45:56.000Z",
-      "refreshedAt": "2026-12-10T00:59:21.496Z",
+      "refreshedAt": "2026-12-11T03:39:57.046Z",
       "stale": true
     },
     "Coal": {
@@ -54,7 +54,7 @@
       "source": "Yahoo Finance coal futures/alternative symbol",
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/MTF%3DF?range=5d&interval=1d",
       "quoteTime": "2025-02-06T09:12:41.000Z",
-      "refreshedAt": "2026-12-10T00:59:21.735Z",
+      "refreshedAt": "2026-12-11T03:39:57.209Z",
       "stale": true
     }
   }
