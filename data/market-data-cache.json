@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T16:45:15.033Z",
-  "expiresAt": "2026-12-18T16:45:15.033Z",
+  "generatedAt": "2026-12-18T16:24:09.716Z",
+  "expiresAt": "2026-12-19T16:24:09.716Z",
   "sourcePolicy": "Daily market cache refreshes at most once per calendar day. Yahoo chart data is a clearly marked fallback until Alpha Vantage, FMP, or another terms-safe provider is configured. Direct source values should be preferred over calculated values.",
   "records": {}
 }
